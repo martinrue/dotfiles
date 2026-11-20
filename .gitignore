@@ -6,3 +6,5 @@ aliases.local
 .worktrees/
 .node-version
 
+
+**/.claude/settings.local.json
